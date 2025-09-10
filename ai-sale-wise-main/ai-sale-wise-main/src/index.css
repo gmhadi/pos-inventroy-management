@@ -1,0 +1,167 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* POS System Design System - Professional Business Theme */
+
+@layer base {
+  :root {
+    /* Business Theme - Light Mode */
+    --background: 0 0% 100%;
+    --foreground: 216 19% 16%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 216 19% 16%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 216 19% 16%;
+
+    /* Primary - Professional Navy */
+    --primary: 216 69% 25%;
+    --primary-foreground: 0 0% 98%;
+    --primary-glow: 216 69% 35%;
+
+    /* Secondary - Clean Gray */
+    --secondary: 215 25% 95%;
+    --secondary-foreground: 216 19% 16%;
+
+    /* Muted - Subtle Grays */
+    --muted: 215 25% 95%;
+    --muted-foreground: 215 9% 51%;
+
+    /* Accent - Success Green */
+    --accent: 142 69% 58%;
+    --accent-foreground: 0 0% 98%;
+
+    /* Success - Revenue Green */
+    --success: 142 69% 58%;
+    --success-foreground: 0 0% 98%;
+
+    /* Warning - Alert Orange */
+    --warning: 25 95% 53%;
+    --warning-foreground: 0 0% 98%;
+
+    /* Destructive - Error Red */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    /* Borders & Inputs */
+    --border: 215 25% 88%;
+    --input: 215 25% 88%;
+    --ring: 216 69% 25%;
+
+    /* Special POS Colors */
+    --cash: 142 69% 58%;
+    --card: 216 69% 25%;
+    --revenue: 142 69% 58%;
+    --expense: 0 84% 60%;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(216 69% 25%), hsl(216 69% 35%));
+    --gradient-success: linear-gradient(135deg, hsl(142 69% 58%), hsl(142 69% 48%));
+    --gradient-dashboard: linear-gradient(135deg, hsl(215 25% 98%), hsl(0 0% 100%));
+
+    /* Shadows */
+    --shadow-elegant: 0 10px 30px -10px hsl(216 69% 25% / 0.2);
+    --shadow-card: 0 4px 12px -2px hsl(216 19% 16% / 0.1);
+    --shadow-glow: 0 0 40px hsl(216 69% 35% / 0.3);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-fast: all 0.15s ease-out;
+
+    --radius: 0.75rem;
+
+    /* Sidebar */
+    --sidebar-background: 216 69% 25%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 216 69% 35%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 216 69% 30%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 216 69% 20%;
+    --sidebar-ring: 216 69% 35%;
+  }
+
+  .dark {
+    /* Business Theme - Dark Mode */
+    --background: 216 19% 9%;
+    --foreground: 0 0% 98%;
+
+    --card: 216 19% 12%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 216 19% 12%;
+    --popover-foreground: 0 0% 98%;
+
+    /* Primary - Bright Blue for dark mode */
+    --primary: 216 69% 65%;
+    --primary-foreground: 216 19% 9%;
+    --primary-glow: 216 69% 75%;
+
+    /* Secondary - Dark Gray */
+    --secondary: 216 19% 15%;
+    --secondary-foreground: 0 0% 98%;
+
+    /* Muted - Darker Grays */
+    --muted: 216 19% 15%;
+    --muted-foreground: 215 9% 65%;
+
+    /* Accent - Success Green */
+    --accent: 142 69% 58%;
+    --accent-foreground: 216 19% 9%;
+
+    /* Success - Revenue Green */
+    --success: 142 69% 58%;
+    --success-foreground: 216 19% 9%;
+
+    /* Warning - Alert Orange */
+    --warning: 25 95% 53%;
+    --warning-foreground: 216 19% 9%;
+
+    /* Destructive - Error Red */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    /* Borders & Inputs */
+    --border: 216 19% 18%;
+    --input: 216 19% 18%;
+    --ring: 216 69% 65%;
+
+    /* Special POS Colors */
+    --cash: 142 69% 58%;
+    --card: 216 69% 65%;
+    --revenue: 142 69% 58%;
+    --expense: 0 84% 60%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(216 69% 65%), hsl(216 69% 55%));
+    --gradient-success: linear-gradient(135deg, hsl(142 69% 58%), hsl(142 69% 48%));
+    --gradient-dashboard: linear-gradient(135deg, hsl(216 19% 12%), hsl(216 19% 9%));
+
+    /* Shadows */
+    --shadow-elegant: 0 10px 30px -10px hsl(0 0% 0% / 0.4);
+    --shadow-card: 0 4px 12px -2px hsl(0 0% 0% / 0.3);
+    --shadow-glow: 0 0 40px hsl(216 69% 65% / 0.3);
+
+    /* Sidebar */
+    --sidebar-background: 216 19% 12%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 216 69% 65%;
+    --sidebar-primary-foreground: 216 19% 9%;
+    --sidebar-accent: 216 19% 18%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 216 19% 18%;
+    --sidebar-ring: 216 69% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
